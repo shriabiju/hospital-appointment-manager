@@ -25,9 +25,8 @@ app = FastAPI(title="Healthcare Appointment & Follow-up Manager")
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-        "https://doctor-appointment-manager.shria-biju.workers.dev",
         "http://localhost:5173",
-        "http://localhost:3000",
+        "https://doctor-appointment-manager.shria-biju.workers.dev",
     ],
     allow_credentials=True,
     allow_methods=["*"],

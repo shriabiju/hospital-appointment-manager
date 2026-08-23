@@ -98,7 +98,7 @@ All three portals are fully wired (`frontend/src/App.jsx`), gated by
 
 #### Post-Visit Summary
 
-<img src="frontend/public/screenshots/doctor/doc_postvisit_summary.png" alt="Doctor Post-Visit Summary" width="100%">
+<img src="frontend/public/screenshots/doctor/doc_previsit_summary.png" alt="Doctor Post-Visit Summary" width="100%">
 
 ### Patient Portal
 
@@ -109,10 +109,6 @@ All three portals are fully wired (`frontend/src/App.jsx`), gated by
 #### Find a Doctor
 
 <img src="frontend/public/screenshots/patient/patient_find_doc.png" alt="Find a Doctor" width="100%">
-
-#### Patient Login
-
-<img src="frontend/public/screenshots/patient/patient_login.png" alt="Patient Login" width="100%">
 
 #### Medication Reminders
 

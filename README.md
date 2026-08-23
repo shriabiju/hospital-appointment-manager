@@ -1,5 +1,17 @@
 # Healthcare Appointment & Follow-up Manager
 
+## 🌐 Live Demo
+
+**[https://doctor-appointment-manager.shriabiju.workers.dev](https://doctor-appointment-manager.shriabiju.workers.dev)**
+
+No setup needed — log straight in with the demo accounts below and try the patient, doctor, and admin portals immediately.
+
+| Role    | Email                       | Password      |
+|---------|------------------------------|----------------|
+| Patient | `demo.patient@example.com`   | `DemoPass123`  |
+| Doctor  | `dr.mehta@example.com`       | `DemoPass123`  |
+| Admin   | `admin@example.com`          | `DemoPass123`  |
+
 Role-based clinic platform (patient / doctor / admin) with AI-assisted
 pre-visit and post-visit summaries, medication reminders, email
 notifications, and Google Calendar sync.

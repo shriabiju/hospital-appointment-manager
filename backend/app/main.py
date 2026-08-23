@@ -26,7 +26,7 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:5173",
-        "https://doctor-appointment-manager.shria-biju.workers.dev",
+        "https://doctor-appointment-manager.shriabiju.workers.dev",
     ],
     allow_credentials=True,
     allow_methods=["*"],
